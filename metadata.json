@@ -1,0 +1,6 @@
+{
+  "name": "Clean Voice Cleanup Unit Clone",
+  "description": "Modular, responsive clone of the Clean in-browser voice cleanup unit and reference guide with waveform/spectrum LCD, analog VU & PPM meters, rotary knobs, 10-band EQ rack, and editable placeholder content blocks.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
